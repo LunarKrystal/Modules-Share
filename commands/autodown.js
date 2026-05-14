@@ -24,7 +24,7 @@ const stateManager = {
 
 module.exports.config = {
     name: "autodown",
-    version: "1.0.8",
+    version: "1.0.9",
     hasPermssion: 2, // Tránh thành viên nhóm phá
     credits: "Khôi", // Gemini refactored | Hãy tôn trọng tác giả và đừng thay credit để nhận update nhé ae
     description: "Tự động tải video/ảnh/audio từ các nền tảng",
@@ -68,7 +68,7 @@ module.exports.handleEvent = async ({ api, event }) => {
     if (!targetURL) return;
 
     try {
-        const { data: res } = await axios.get(`https://lunarkrystal.qzz.io/api/Downr?url=${encodeURIComponent(targetURL)}`);
+        const { data: res } = await axios.get(`https://lvdpurple.site/api/Downr?url=${encodeURIComponent(targetURL)}`);
         const mediaData = res.data;
 
         if (!mediaData) return;
